@@ -4,7 +4,7 @@
 
 משחק נסיעה חופשית ל-Windows ולאנדרואיד: 35 כלי רכב, עיר, אוטוסטרדה, הרים, מסלול קפיצות ומסלול שטח.
 
-**[להורדת המשחק והסרטון](../../releases/latest)** · במחשב: מחלצים את ה-ZIP ומפעילים את `DriveSim.exe`. בטלפון: מתקינים את `DriveSim.apk`.
+**[להורדת המשחק](../../releases/latest)** · [לסרטון](../../releases/tag/v1.1) · במחשב: מחלצים את ה-ZIP ומפעילים את `DriveSim.exe`. בטלפון: מתקינים את `DriveSim.apk`.
 
 *Free-roam driving game for Windows and Android. Download the ZIP (PC) or the APK (phone) from Releases.*
 
