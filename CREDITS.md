@@ -54,6 +54,8 @@
 - עצים: ez-tree, רישיון MIT (`licenses/ez-tree.txt`)
 - מנוע המשחק: Godot 4.8, רישיון MIT (`licenses/godot.txt`)
 - אייקונים: Material Design Icons של Pictogrammers, רישיון Apache 2.0 (`licenses/material-design-icons.txt`)
+- גופן בגרסת הטלפון: Heebo, רישיון SIL OFL 1.1 (`licenses/heebo.txt`)
+- הדגמים עברו עיבוד והתאמה למשחק. בגרסת הטלפון יש בהם פחות פרטים.
 
 ## הקלטות (Freesound)
 
